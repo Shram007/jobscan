@@ -6,6 +6,18 @@ reads this file, reads your resume, interviews you, and builds your own copy of 
 workflow: the daily scan, the dashboard, the apply queue, resume tailoring and the
 scheduled routines.
 
+**Before you start, connect Exa (required).** The setup and the scheduled routines use it to
+search the web for new company job boards and to read job postings that block automated
+requests. Search and fetch are free at Exa's free rate limit, with no Exa account needed.
+
+1. In the Claude app (web or desktop), start a new chat, select the **+** button and choose
+   **Add connector**.
+2. Search for **Exa**, select **Connect to Claude** and approve access.
+3. Use Claude Code signed in with the same Claude account, so it sees the connector too.
+   Start a new session after connecting.
+
+Then paste this:
+
 ```
 Clone <this repo's GitHub URL> into a folder on my computer, then read
 SETUP-WITH-CLAUDE.md in it and follow it from the top. I'm looking for analyst roles.
@@ -66,6 +78,12 @@ Check, and help install whatever is missing:
 - A way to make PDFs from .docx: Microsoft Word on Windows, or LibreOffice (`soffice`) on
   Mac or Linux. `resume-tailor/scripts/docx2pdf.py` uses whichever it finds.
 - git and a GitHub account.
+- **Exa (required).** Check that `web_search_exa` and `web_fetch_exa` are among your tools,
+  then call each once: search for "data analyst jobs" and fetch `https://example.com`. They
+  fail independently. If either is missing or errors, stop and ask them to connect the Exa
+  connector (the steps at the top of this file) and start a new session, then check again.
+  Do not go on without both. If Exa answers with a rate-limit error, ask them to sign in
+  to Exa through the connector, which raises the limit.
 
 Then:
 

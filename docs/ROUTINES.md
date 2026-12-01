@@ -31,6 +31,13 @@ delete steps for sources they do not use, and paste the rest into a scheduled ta
   `queue-config.json > tailor` and `tailor.py > DEFAULTS["local_allowed_tools"]` for the
   shape).
 
+Every scheduled task needs the **Exa connector** (connected once in Claude, see the top of
+`SETUP-WITH-CLAUDE.md`). The daily scan uses it to discover new boards and to read boards
+that refuse a direct request; nightly tailoring uses it for postings that refuse one. When
+you create a desktop or cloud task, check that Exa is among its connectors. A `claude -p`
+run must allow `mcp__claude_ai_Exa__web_fetch_exa` and `mcp__claude_ai_Exa__web_search_exa`
+(`tailor.py` already does).
+
 Name the schedule after the job ("Job scan, daily 7 PM") so they can find it.
 
 A scheduled run cannot ask the person anything. That is why every prompt says what to do
