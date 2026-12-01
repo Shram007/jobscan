@@ -22,3 +22,8 @@ __pycache__/
 build/
 dist/
 node_modules/
+
+# per-run scratch
+resume-tailor/work/
+dashboard-diagnose.txt
+jobscan/runs/

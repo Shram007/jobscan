@@ -38,8 +38,9 @@
       "New Grad Software Engineer 2025 OR 2026 site:job-boards.greenhouse.io"
     ],
     "selftest_expected": {
+      "board_from_url": 19,
       "filters": 133,
-      "parse_board": 51,
+      "parse_board": 57,
       "push": 35,
       "build_dashboard": 10,
       "sr_twopass": 13,
@@ -68,8 +69,12 @@
       "inbox": 35,
       "intuit_twopass": 15,
       "resume_match": 26,
-      "score_matches": 10
-    }
+      "score_matches": 10,
+      "workday_twopass": 37
+    },
+    "workday_queries": [
+      "analyst"
+    ]
   },
   "referral_companies": [
     "ExampleCorp",
@@ -206,6 +211,23 @@
       "status": "active",
       "consecutive_fetch_failures": 0,
       "notes": "jobs.intuit.com TalentBrew, fetched by jobscan/intuit_twopass.py (2026-10-17). Referral company."
-    }
+    },
+    "workday": [
+      {
+        "slug": "example/Example_Careers",
+        "name": "Example Co",
+        "url": "https://example.wd5.myworkdayjobs.com/Example_Careers",
+        "queries": [
+          "data analyst",
+          "business analyst"
+        ],
+        "status": "parked",
+        "fetch_mode": "twopass",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": null,
+        "notes": "Shape example only, never fetched. Add real Workday boards with jobscan/board_from_url.py (see docs/ADD-A-BOARD.md)."
+      }
+    ]
   }
 }

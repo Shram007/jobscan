@@ -8,12 +8,14 @@ The screenshot uses synthetic data (`job-dashboard-data.json` is generated demo 
 
 ## What it does
 
-- **Scan and filter.** Parses Greenhouse, Lever, Ashby, SmartRecruiters and Amazon boards (`parse_board.py`), then applies work-authorization, title, location, seniority and dedup rules (`filters.py`). Every rule is a small pure function with a self-test built from a bug it once shipped.
+- **Scan and filter.** Parses Greenhouse, Lever, Ashby, SmartRecruiters, Workday and Amazon boards (`parse_board.py`, with two-pass fetchers for boards whose list has no description), then applies work-authorization, title, location, seniority and dedup rules (`filters.py`). Every rule is a small pure function with a self-test built from a bug it once shipped.
 - **Rank, don't filter.** `apply_queue.py` orders pending roles by match grade, freshness, form length, resume readiness and title fit, with an effort estimate per role. `--minutes 30` returns what fits in a 30-minute session. Weights live in `queue-config.json`.
 - **Apply pack.** `apply_pack.py` creates one folder per application: the job description pulled from the ATS API, the best existing resume, and a tailoring request when no tailored resume exists. A blank `profile.json` field surfaces as a pack warning rather than a duplicated file.
 - **Verify a posting is still open.** `check_live.py` decides open or closed from each ATS's own API instead of trusting HTTP status codes, which were measured to be wrong on most sites.
 - **History, not just state.** Status changes are recorded as immutable events in SQLite (`store.py`). Current status is derived from the log, so it cannot drift, and follow-up reminders have real dates.
 - **Closed vs not a fit.** Removed roles are split by reason: a posting that was taken down says nothing about fit, so only roles you rejected on merit count as "not a fit". Both stay blocked from re-appearing, and each removal is an event in the log.
+- **Your own boards.** `board_from_url.py` turns a pasted list of careers links into scanned boards and names the job system behind the rest; [docs/ADD-A-BOARD.md](docs/ADD-A-BOARD.md) covers writing a fetcher for a new one.
+- **Tailored resumes and letters.** Claude skills in `.claude/skills/` build a one-page resume or cover letter per posting from a verified fact sheet only (`resume-tailor/scripts/build_resume.js`, `build_letter.js`), and the dashboard links each file to its role by name.
 - **Daily digest.** `digest.py` writes a one-page markdown summary: apply next, new strong matches, follow-ups due, funnel.
 - **Local dashboard.** `serve.py` serves a single-page dashboard on `127.0.0.1` with an "Apply next" panel and a confirm-before-marking-applied flow.
 
@@ -30,13 +32,13 @@ No dependencies to install. Development tools (`pytest`, `ruff`) are optional: `
 
 To use it for real, copy `profile.example.json` to `profile.json` and `referrals.example.json` to `referrals.json` (both are gitignored once copied), then point the scan at your own boards in `scan-config.json`.
 
-**Easiest path:** let Claude set it up for you. Paste the prompt at the top of [SETUP-WITH-CLAUDE.md](SETUP-WITH-CLAUDE.md) into Claude; it interviews you, retunes the filters and scoring for your target roles, and writes your resume-tailoring skills.
+**Easiest path:** let Claude set it up for you. Paste the prompt at the top of [SETUP-WITH-CLAUDE.md](SETUP-WITH-CLAUDE.md) into Claude; it reads your resume, judges which roles you fit, interviews you, retunes the filters and scoring (an analyst preset is in [docs/ANALYST-PRESET.md](docs/ANALYST-PRESET.md)), adds the companies you care about, and sets up the skills and scheduled routines ([docs/ROUTINES.md](docs/ROUTINES.md)).
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  A["ATS boards<br/>Greenhouse, Lever, Ashby,<br/>SmartRecruiters"] -->|"parse_board.py"| B["filters.py<br/>work-auth, title, location,<br/>seniority, dedup"]
+  A["ATS boards<br/>Greenhouse, Lever, Ashby,<br/>SmartRecruiters, Workday"] -->|"parse_board.py"| B["filters.py<br/>work-auth, title, location,<br/>seniority, dedup"]
   B -->|"push.py"| C[("job-dashboard-data.json")]
   C --> D["apply_queue.py<br/>ranked, time-boxed"]
   D --> E["apply_pack.py<br/>JD, resume, answers"]
@@ -60,7 +62,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for module responsibilities, in
 
 ## Testing
 
-- 885 self-test checks across 32 modules (`python jobscan/selftests.py`)
+- 947 self-test checks across 34 modules (`python jobscan/selftests.py`)
 - 216 pytest tests including randomized invariant tests (`python -m pytest -q`)
 - Golden filter baseline (`python jobscan/golden/verify.py`)
 - CI runs lint, self-tests, pytest and the golden check on Linux and Windows (`.github/workflows/ci.yml`)
@@ -68,7 +70,8 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for module responsibilities, in
 ## Limitations
 
 - The filter rules encode one candidate's situation (needs visa sponsorship, holds a Master's degree). Adapting them means editing `filters_*.py`; moving the remaining rules into `profile.json` is the next step.
-- Resume tailoring itself is not automated here. The pack prepares the job description and a request; a person or an LLM does the writing.
+- Tailoring is model work: the skills and builders make it repeatable and fact-checked, but Claude does the writing, and the fact sheet is only as good as the interview behind it.
+- The Workday fetcher is tested against canned responses; its first live run is the real test. `check_live.py` has no Workday adapter yet.
 - The dashboard template is a single large HTML file, and `serve.py` applies string patches to it. Splitting it into modules is the main refactor left.
 - Scanning depends on the public posting APIs of each ATS. Check each provider's terms and keep request rates polite.
 
