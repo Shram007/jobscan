@@ -90,7 +90,7 @@ def canon_match(label, title=None):
 VALID_SOURCES = {
     "Greenhouse", "Greenhouse API", "Ashby", "Lever", "Amazon API",
     "SmartRecruiters", "Simplify", "Exa", "WebSearch", "Chrome", "YC",
-    "WeWorkRemotely", "Intuit Careers",
+    "WeWorkRemotely", "Intuit Careers", "Workday",
 }
 
 ENTRY_KEYS = ("title", "company", "location", "url", "match", "source",

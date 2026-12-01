@@ -12,7 +12,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCRIPTS = ["filters", "parse_board", "push", "gh_twopass", "sr_twopass", "intuit_twopass",
+SCRIPTS = ["filters", "parse_board", "push", "gh_twopass", "sr_twopass", "intuit_twopass", "workday_twopass", "board_from_url",
            "self_improve", "discover_boards", "serve", "build_dashboard",
            "migrate_state", "check_live", "applications", "store", "apply_queue", "apply_pack", "digest", "removals", "candidate",
            "resume_match", "score_matches",

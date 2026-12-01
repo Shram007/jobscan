@@ -211,7 +211,7 @@ def cleanup_runs(runs_dir, today, keep_days=7, apply=False):
 
 # --- the update pass --------------------------------------------------------
 def iter_list_boards(cfg):
-    for ats in ("greenhouse", "ashby", "lever", "smartrecruiters"):
+    for ats in ("greenhouse", "ashby", "lever", "smartrecruiters", "workday"):
         for b in cfg["boards"].get(ats, []):
             yield ats, b
 

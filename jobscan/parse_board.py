@@ -20,6 +20,7 @@ CLI:
   python parse_board.py --ats simplify --in listings.json --out jobs.json
   python parse_board.py --ats amazon   --in raw.json --out jobs.json --referral
   python parse_board.py --ats intuit   --in intuit_board.json --out jobs.json   (from intuit_twopass.py --fetch)
+  python parse_board.py --ats workday  --in workday_acme_Ext.json --out jobs.json (from workday_twopass.py --fetch)
   python parse_board.py --selftest
 
 Add --freshness board-freshness.log to append a freshness line.
@@ -41,6 +42,7 @@ SOURCE_NAMES = {
     "simplify": "Simplify",
     "amazon": "Amazon API",
     "intuit": "Intuit Careers",
+    "workday": "Workday",
 }
 
 
@@ -574,6 +576,32 @@ def parse_intuit(raw, referral=True):
     return jobs, data.get("totalFound"), "json"
 
 
+def parse_workday(raw, company="", referral=False):
+    """Board payload written by workday_twopass.py --fetch.
+
+    {"totalFound": N, "company": "...", "board": "tenant/site", "results":
+    [{url, title, company, location, datePosted, description}]}. The
+    description is the full posting HTML from pass 2, so work-auth, the
+    new-grad gate and seniority all run on full text.
+    """
+    jobs = []
+    data = _try_json(raw)
+    if not isinstance(data, dict):
+        return jobs, None, "empty"
+    for j in data.get("results") or []:
+        jobs.append({
+            "title": j.get("title", ""),
+            "company": company or j.get("company") or data.get("company") or "",
+            "location": j.get("location") or "",
+            "url": j.get("url", ""),
+            "postedDate": iso_day(j.get("datePosted")),
+            "source": "Workday",
+            "referral": referral,
+            "text": _strip_html(j.get("description") or ""),
+        })
+    return jobs, data.get("totalFound"), "json"
+
+
 # --------------------------------------------------------------------------
 # Driver
 # --------------------------------------------------------------------------
@@ -586,6 +614,7 @@ PARSERS = {
     "simplify": lambda raw, a: parse_simplify(raw),
     "amazon": lambda raw, a: parse_amazon(raw, a.referral),
     "intuit": lambda raw, a: parse_intuit(raw, True),
+    "workday": lambda raw, a: parse_workday(raw, a.company, a.referral),
 }
 
 
@@ -827,6 +856,18 @@ def _selftest():
     check("intuit date", jobs10[0]["postedDate"], "2026-10-16")
     check("intuit text", "sponsor visas" in jobs10[0]["text"], True)
     check("intuit referral", jobs10[0]["referral"], True)
+
+    wd = json.dumps({"totalFound": 1, "company": "Acme", "board": "acme/Ext", "results": [
+        {"url": "https://acme.wd5.myworkdayjobs.com/Ext/job/Remote-USA/Data-Analyst_R1",
+         "title": "Data Analyst", "company": "Acme Corp", "location": "Remote USA, United States of America",
+         "datePosted": "2026-11-30", "description": "<p>SQL &amp; Tableau.</p>"}]})
+    jobs11, tot11, _ = parse_workday(wd)
+    check("workday company from record", jobs11[0]["company"], "Acme Corp")
+    check("workday company override", parse_workday(wd, "Acme")[0][0]["company"], "Acme")
+    check("workday date", jobs11[0]["postedDate"], "2026-11-30")
+    check("workday text", jobs11[0]["text"], "SQL & Tableau.")
+    check("workday source", jobs11[0]["source"], "Workday")
+    check("workday total", tot11, 1)
 
     if fails:
         print("SELFTEST FAILED (%d):" % len(fails))

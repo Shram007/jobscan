@@ -11,7 +11,7 @@ Three jobs:
   2. text       Given a saved API payload and the job URL, print clean JD text.
 
   3. name       Given company + role title, print the output filename stem,
-                e.g. YourName_RetellAI_SWE-NG
+                e.g. JaneDoe_Acme_DA (the prefix comes from profile.json > name)
 
 Usage:
   python3 jd_tools.py endpoint --url <job-url>
@@ -56,6 +56,18 @@ def endpoint_for(url: str):
             f"https://api.smartrecruiters.com/v1/companies/{m.group(1)}/postings/{m.group(2)}",
             "smartrecruiters",
         )
+
+    # Workday: <tenant>.wd<N>.myworkdayjobs.com/[<locale>/]<site>/job/<loc>/<title>_<id>
+    #      or  wd<N>.myworkdaysite.com/[<locale>/]recruiting/<tenant>/<site>/job/...
+    # The job's JSON lives at https://<host>/wday/cxs/<tenant>/<site>/job/... (plain GET).
+    m = re.search(r"https?://(([a-z0-9-]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?"
+                  r"([^/?#]+)(/job/[^?#]+)", u)
+    if m and m.group(3) != "wday":
+        return (f"https://{m.group(1)}/wday/cxs/{m.group(2)}/{m.group(3)}{m.group(4)}", "workday")
+    m = re.search(r"https?://(wd\d+\.myworkdaysite\.com)/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/"
+                  r"([^/?#]+)/([^/?#]+)(/job/[^?#]+)", u)
+    if m:
+        return (f"https://{m.group(1)}/wday/cxs/{m.group(2)}/{m.group(3)}{m.group(4)}", "workday")
 
     return (None, "unknown")
 
@@ -133,6 +145,10 @@ def extract_text(payload: str, url: str = "") -> dict:
         jid = _job_id(url)
         data = next((j for j in data if jid and jid in json.dumps(j)), data[0] if data else {})
 
+    # Workday detail payload: everything sits under jobPostingInfo.
+    if isinstance(data, dict) and isinstance(data.get("jobPostingInfo"), dict):
+        data = data["jobPostingInfo"]
+
     title = data.get("title") or data.get("text") or ""
     loc = data.get("location")
     if isinstance(loc, dict):
@@ -174,6 +190,16 @@ def extract_text(payload: str, url: str = "") -> dict:
 # --------------------------------------------------------------------------
 
 ROLE_ABBREV = [
+    # Analyst tracks first, so "Data Analyst" never falls through to a generic tag.
+    (r"business\s*intelligence|\bbi\b", "BI"),
+    (r"analytics\s*engineer", "AE"),
+    (r"data\s*analy(st|tics)", "DA"),
+    (r"business\s*(systems\s*)?analyst", "BA"),
+    (r"financial\s*analyst|\bfp\s*&\s*a\b|\bfp&a\b", "FA"),
+    (r"product\s*analyst", "PA"),
+    (r"operations\s*analyst|ops\s*analyst", "OA"),
+    (r"(marketing|growth)\s*analyst", "MA"),
+    (r"(risk|credit)\s*analyst", "RA"),
     (r"forward\s*deployed", "FDE"),
     (r"found(ing|er)", "FND"),
     (r"machine\s*learning|\bml\b", "MLE"),
@@ -193,7 +219,8 @@ ROLE_ABBREV = [
 ]
 
 # Only used when nothing in ROLE_ABBREV matched at all.
-GENERIC_FALLBACK = [(r"engineer", "ENG"), (r"scientist", "SCI"), (r"developer", "DEV")]
+GENERIC_FALLBACK = [(r"analyst", "AN"), (r"engineer", "ENG"), (r"scientist", "SCI"),
+                    (r"developer", "DEV")]
 
 NEW_GRAD = re.compile(r"new\s*grad|college\s*grad|recent\s*graduate|university\s*grad", re.I)
 
@@ -225,8 +252,22 @@ def role_abbrev(role: str) -> str:
     return stem
 
 
-def filename_stem(company: str, role: str) -> str:
-    return f"YourName_{ascii_squash(company)}_{role_abbrev(role)}"
+def file_prefix() -> str:
+    """The candidate's file prefix from profile.json (via jobscan/candidate.py),
+    so files made here match what the dashboard links. "YourName" until set up."""
+    import os
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path.insert(0, os.path.join(here, "..", "..", "jobscan"))
+    try:
+        import candidate
+        prefix = candidate.file_prefix()
+        return "YourName" if prefix == "Candidate" else prefix
+    except Exception:  # noqa: BLE001  a missing or broken profile must not stop a tailor
+        return "YourName"
+
+
+def filename_stem(company: str, role: str, prefix: str = None) -> str:
+    return f"{prefix or file_prefix()}_{ascii_squash(company)}_{role_abbrev(role)}"
 
 
 # --------------------------------------------------------------------------
@@ -245,17 +286,29 @@ def selftest():
        "https://api.lever.co/v0/postings/jobgether/87c9e999-ba8c-47c0-9047-1db91f3cdabd",
        "lever endpoint")
     eq(endpoint_for("https://www.workatastartup.com/jobs/89771")[1], "unknown", "unknown ats")
+    eq(endpoint_for("https://acme.wd5.myworkdayjobs.com/en-US/Acme_Ext/job/Remote-USA/Data-Analyst_R12?src=x")[0],
+       "https://acme.wd5.myworkdayjobs.com/wday/cxs/acme/Acme_Ext/job/Remote-USA/Data-Analyst_R12",
+       "workday endpoint")
+    eq(endpoint_for("https://wd3.myworkdaysite.com/recruiting/bigbank/Careers/job/NY/BA_JR9")[0],
+       "https://wd3.myworkdaysite.com/wday/cxs/bigbank/Careers/job/NY/BA_JR9", "workday site endpoint")
+    eq(endpoint_for("https://acme.wd5.myworkdayjobs.com/Acme_Ext")[1], "unknown", "workday board is not a job")
 
-    eq(filename_stem("Retell AI", "Software Engineer (New Grad)"),
+    eq(filename_stem("Retell AI", "Software Engineer (New Grad)", "YourName"),
        "YourName_RetellAI_SWE-NG", "new grad filename")
-    eq(filename_stem("Match Group", "Founding Full Stack Engineer, AI Incubation"),
+    eq(filename_stem("Match Group", "Founding Full Stack Engineer, AI Incubation", "YourName"),
        "YourName_MatchGroup_FND-AI", "founding filename")
-    eq(filename_stem("Figure", "Helix AI Engineer, Training Performance"),
+    eq(filename_stem("Figure", "Helix AI Engineer, Training Performance", "YourName"),
        "YourName_Figure_AI", "ai filename")
-    eq(filename_stem("Sixtyfour", "Software Engineer - Full-Stack"),
+    eq(filename_stem("Sixtyfour", "Software Engineer - Full-Stack", "YourName"),
        "YourName_Sixtyfour_FS-SWE", "fullstack filename")
-    eq(filename_stem("pear-vc", "Member of Technical Staff, AI Agents"),
+    eq(filename_stem("pear-vc", "Member of Technical Staff, AI Agents", "YourName"),
        "YourName_pearvc_AI-MTS", "mts filename")
+    eq(role_abbrev("Data Analyst I"), "DA", "data analyst")
+    eq(role_abbrev("Business Intelligence Analyst"), "BI", "bi analyst")
+    eq(role_abbrev("Business Analyst, Healthcare Analytics"), "BA", "business analyst")
+    eq(role_abbrev("Financial Analyst, FP&A"), "FA", "fp&a")
+    eq(role_abbrev("Associate Analyst"), "AN", "generic analyst")
+    eq(role_abbrev("Data Analyst (New Grad)"), "DA-NG", "analyst new grad")
 
     eq(html_to_text("<p>Hello</p><ul><li>One</li><li>Two</li></ul>"),
        "Hello\n- One\n- Two", "html to text")
@@ -279,6 +332,12 @@ def selftest():
                         "lists": [{"text": "Requirements", "content": "<li>3 years</li>"}]})
     got = extract_text(lever, "https://jobs.lever.co/x/11111111-1111-1111-1111-111111111111")
     eq("Requirements" in got["text"] and "3 years" in got["text"], True, "lever lists merged")
+
+    wd = json.dumps({"jobPostingInfo": {"title": "Data Analyst", "location": "Remote USA",
+                                        "jobDescription": "<p>SQL, Tableau, 0-2 years.</p>"}})
+    got = extract_text(wd, "https://acme.wd5.myworkdayjobs.com/Acme_Ext/job/Remote-USA/Data-Analyst_R12")
+    eq((got["title"], got["location"], got["text"]), ("Data Analyst", "Remote USA", "SQL, Tableau, 0-2 years."),
+       "workday detail")
 
     failed = [c for c in checks if not c[0]]
     for ok, label, got_v, want_v in checks:
