@@ -44,7 +44,8 @@ python resume-tailor/scripts/jd_tools.py text --in resume-tailor/work/<company-s
     --url "<posting url>" > resume-tailor/work/<company-slug>/jd.txt
 ```
 
-If `endpoint` says `unknown`, read the page with your web fetch tool and save its text as
+If `endpoint` says `unknown`, or the request is refused, read the page with `web_fetch_exa`
+(or another web fetch tool) and save its text as
 `jd.txt`. If the text is still empty, **stop and ask for the description to be pasted**.
 Never guess the requirements from the title.
 

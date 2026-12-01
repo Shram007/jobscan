@@ -33,6 +33,11 @@ python selftests.py
 ABORT if anything FAILS. A broken filter is worse than a skipped scan. A count mismatch
 alone is a warning; step 7 reconciles it.
 
+Then probe both Exa tools, which fail independently: `web_fetch_exa` on
+`https://example.com` and `web_search_exa` with a short query. A dead `web_search_exa` only
+skips step 5. A dead `web_fetch_exa` only removes the step 3 fallback. Neither stops the
+scan, because the boards are fetched with `curl`. Report both in the tool-health line.
+
 ## Step 1: window and dedup
 
 afterDate = `tunables.afterDate_lookback_hours` (default 24) back from now. `../seen-urls.txt`
@@ -81,8 +86,10 @@ Mark a referral company's records with `parse_board.py --referral` (the list is
 `scan-config.json > referral_companies`).
 
 If `parse_board.py` prints the text-starvation WARNING for a board, that board is a FETCH
-FAILURE, not a partial success. If the fetch itself errors, retry once, then record it as
-a failure and carry on with the other boards.
+FAILURE, not a partial success. If the fetch itself errors, retry once. If `curl` is
+refused (a 403, or a block page instead of JSON), try `web_fetch_exa` on the same URL once
+and save the returned text as the raw file. If that fails too, or comes back cut off,
+record the board as a failure and carry on with the other boards.
 
 ## Step 4: screen
 
@@ -100,8 +107,9 @@ every board, suspect empty description text before believing the numbers.
 
 ## Step 5 (optional): discover new boards
 
-Only if the scheduled task has a web search tool. Search each query in
-`tunables.discovery_queries`, save the result URLs one per line, then:
+Run `web_search_exa` (10 to 15 results) for each query in `tunables.discovery_queries` and
+save every result URL, one per line. Exa's published dates are estimates: never use them
+as a date filter. If `web_search_exa` was dead in step 0, skip this step and say so. Then:
 
 ```
 python discover_boards.py --extract --in runs/<today>/disc_urls.txt --config ../scan-config.json --out runs/<today>/disc_candidates.json
@@ -122,6 +130,7 @@ Report, in this order:
 3. Work-authorization rejects by trigger, and any ambiguous cases kept.
 4. Per-board text coverage, and every fetch failure.
 5. The strongest matches for {their target tracks, for example data analyst and business analyst}.
+6. Tool health: one line for both Exa tools and any board that needed the Exa fallback.
 
 Then merge, following `job-dashboard-push`: always with `--not-a-fit ../not-a-fit.json`,
 dry run first, then the write:

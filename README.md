@@ -32,7 +32,7 @@ No dependencies to install. Development tools (`pytest`, `ruff`) are optional: `
 
 To use it for real, copy `profile.example.json` to `profile.json` and `referrals.example.json` to `referrals.json` (both are gitignored once copied), then point the scan at your own boards in `scan-config.json`.
 
-**Easiest path:** let Claude set it up for you. Paste the prompt at the top of [SETUP-WITH-CLAUDE.md](SETUP-WITH-CLAUDE.md) into Claude; it reads your resume, judges which roles you fit, interviews you, retunes the filters and scoring (an analyst preset is in [docs/ANALYST-PRESET.md](docs/ANALYST-PRESET.md)), adds the companies you care about, and sets up the skills and scheduled routines ([docs/ROUTINES.md](docs/ROUTINES.md)).
+**Easiest path:** let Claude set it up for you. First connect the Exa connector in Claude (required; the steps are at the top of [SETUP-WITH-CLAUDE.md](SETUP-WITH-CLAUDE.md)), then paste the prompt at the top of [SETUP-WITH-CLAUDE.md](SETUP-WITH-CLAUDE.md) into Claude; it reads your resume, judges which roles you fit, interviews you, retunes the filters and scoring (an analyst preset is in [docs/ANALYST-PRESET.md](docs/ANALYST-PRESET.md)), adds the companies you care about, and sets up the skills and scheduled routines ([docs/ROUTINES.md](docs/ROUTINES.md)).
 
 ## Architecture
 
