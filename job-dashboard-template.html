@@ -5,6 +5,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AF%3C/text%3E%3C/svg%3E">
 <title>Job Dashboard</title>
 <script>
 /* Theme: Light (default), Dark, or Auto (follow the OS). Applied here, before the
@@ -761,7 +762,7 @@ body{font-family:var(--sans);background:var(--ground);color:var(--ink);-webkit-f
     <div id="connectionsContainer">
       <div class="empty-state">
         <h3>No connections yet</h3>
-        <p>Run the job search pipeline to populate LinkedIn connections.</p>
+        <p>People to reach out to at your target companies show up here. Ask Claude to find contacts at a company and add them.</p>
       </div>
     </div>
   </div>
@@ -880,7 +881,10 @@ function syncEnabled() { return !!SYNC_URL && !!syncToken(); }
 const SYNC_BANNER_HIDDEN_KEY = 'jobdash_syncbanner_hidden_v1';
 function renderSyncBanner() {
   let el = document.getElementById('syncBanner');
-  if (syncEnabled() || localStorage.getItem(SYNC_BANNER_HIDDEN_KEY) === '1') { if (el) el.remove(); return; }
+  // Served by serve.py with no .sync-token: sync is a server setting, so a pasted token
+  // could not turn it on. Nothing to offer, so no banner.
+  const serverNoSync = !!(window.__BOOT__ && !window.__BOOT__.syncReady);
+  if (serverNoSync || syncEnabled() || localStorage.getItem(SYNC_BANNER_HIDDEN_KEY) === '1') { if (el) el.remove(); return; }
   if (!el) {
     el = document.createElement('div');
     el.id = 'syncBanner';
@@ -3638,7 +3642,7 @@ function renderReferralJobs() {
 function renderConnections() {
   const container = document.getElementById('connectionsContainer');
   if (connections.length === 0) {
-    container.innerHTML = `<div class="empty-state"><h3>No connections yet</h3><p>Run the job search pipeline for a company to populate the Claude Reach Out list here.</p></div>`;
+    container.innerHTML = `<div class="empty-state"><h3>No connections yet</h3><p>People to reach out to at your target companies show up here. Ask Claude to find contacts at a company and add them.</p></div>`;
     return;
   }
 

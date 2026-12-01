@@ -7,7 +7,8 @@
     "match": "✅ Good",
     "source": "Ashby",
     "postedDate": "2026-11-28",
-    "status": "applied"
+    "status": "applied",
+    "statusAt": "2026-11-27"
   },
   {
     "title": "Platform Engineer",
@@ -17,7 +18,8 @@
     "match": "🔥 Strong",
     "source": "Ashby",
     "postedDate": "2026-11-26",
-    "status": "applied"
+    "status": "applied",
+    "statusAt": "2026-11-18"
   },
   {
     "title": "Software Engineer, New Grad",

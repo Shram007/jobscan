@@ -1,0 +1,85 @@
+{
+  "_variant": "startup",
+  "_use_when": "demo data: replace with your own base resume (see SETUP-WITH-CLAUDE.md, step 4)",
+  "_derived_from": "synthetic",
+  "name": "Your Name",
+  "contact": "City, ST | +1 555 000 0000 | you@example.com",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/your-handle"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/your-handle"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://example.com"
+    }
+  ],
+  "summary": "Entry-level software engineer building **Python** and **TypeScript** services, **React** front ends and **LLM** features on **AWS**.",
+  "sections": [
+    {
+      "heading": "Education",
+      "entries": [
+        {
+          "title": "Example University",
+          "dates": "May 2025",
+          "subtitle": "BS, Computer Science",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "heading": "Experience",
+      "entries": [
+        {
+          "title": "Software Engineer Intern, Example Health",
+          "dates": "Jun 2024 to Aug 2024",
+          "subtitle": "Python, FastAPI, PostgreSQL, Docker",
+          "bullets": [
+            "Built **FastAPI** endpoints over **PostgreSQL** serving appointment data to a **React** client.",
+            "Containerized services with **Docker** and added **CI/CD** checks in GitHub Actions."
+          ]
+        },
+        {
+          "title": "Research Assistant, Example University",
+          "dates": "Sep 2023 to May 2025",
+          "subtitle": "LLM, RAG, LangChain",
+          "bullets": [
+            "Built a **RAG** pipeline with **LangChain** and a **vector DB** over 10k course documents.",
+            "Wrote **evals** for answer quality and cut wrong answers by measuring retrieval recall."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Projects",
+      "entries": [
+        {
+          "title": "Demo Voice Ordering App",
+          "dates": "2025",
+          "subtitle": "TypeScript, Next.js, Redis, AWS",
+          "bullets": [
+            "Shipped a **Next.js** app with **Redis** caching, deployed on **AWS**.",
+            "Added **REST APIs** and **testing** with pytest and Playwright."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Skills",
+      "entries": [
+        {
+          "title": "",
+          "dates": "",
+          "subtitle": "",
+          "bullets": [
+            "Python, TypeScript, JavaScript, SQL, React, Next.js, FastAPI, Node.js, PostgreSQL, Redis, Docker, AWS, Git, Linux, LLM, RAG, LangChain"
+          ]
+        }
+      ]
+    }
+  ]
+}

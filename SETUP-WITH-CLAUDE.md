@@ -151,8 +151,12 @@ match the new rules.
    use Workday, Taleo, iCIMS or Oracle, which this pipeline does not scan. Tech, fintech and
    startups mostly use the four supported systems. For the rest, suggest saved LinkedIn or
    company job alerts, and offer to add a Workday parser later as a separate project.
-9. **Clear the demo data**: empty `job-dashboard-data.json` (keep the JSON shape), empty
-   `seen-urls.txt` and `not-a-fit.json`, and delete the demo PDFs in `tailored/`.
+9. **Clear the demo data** (after step 4 gives them real base resumes): empty
+   `job-dashboard-data.json` (keep the JSON shape, an empty list), empty `seen-urls.txt`
+   and `not-a-fit.json`, delete `match-scores.json`, everything in `jd-cache/`, and the demo
+   PDFs in `tailored/`. Add `match-scores.json` and `jd-cache/` to `.gitignore`; they are
+   regenerated. Before clearing, start the dashboard once on the demo data
+   (`cd jobscan && python serve.py --open`) so they see what they are getting.
 10. **Golden baseline**: the filter rules changed on purpose, so regenerate it
     (`python jobscan/golden/verify.py` shows the mismatch, and the same command with
     `--update` accepts it once the change is intended) and update the expected keep count in
@@ -170,8 +174,12 @@ When everything passes, commit and push to their private repo.
    line a verified fact with its real numbers. End with a **DO NOT USE** list: claims that
    came up in the interview but they could not back up. Every resume and cover letter is
    built only from this file. Show it to them and ask them to correct it.
-2. **Base resumes, `resume-tailor/base/<variant>.json`**: one per variant (for example
-   `data.json` and `finance.json`). Shape, which `scripts/build_resume.js` reads:
+2. **Base resumes, `resume-tailor/base/<variant>.json`**: one per variant. The repo ships
+   a synthetic demo pair (`startup.json`, `bigtech.json`); use them as the format example
+   and replace their content. `score_matches.py` and `apply_pack.py` read exactly these
+   two names, so either keep the names (and decide what each means for them, for example
+   startup = data analyst, bigtech = finance analyst) or rename them in both scripts. Shape,
+   which `scripts/build_resume.js` reads:
 
    ```
    _variant, _use_when, _derived_from      (notes for you, not printed)

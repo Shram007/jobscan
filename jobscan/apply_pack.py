@@ -199,6 +199,16 @@ def build_pack(url, meta=None, root=ROOT, transport=None, conn=None, prof=None, 
     warnings, files = [], []
 
     jd, source, w = fetch_jd(url, transport)
+    if not jd.strip():
+        # The match scorer may already hold this description (jd-cache/), e.g. when the
+        # live page is JS-only or the posting is offline demo data.
+        try:
+            import score_matches
+            rec = score_matches.read_cached_jd(url, os.path.join(root, "jd-cache")) or {}
+        except Exception:  # noqa: BLE001
+            rec = {}
+        if (rec.get("text") or "").strip():
+            jd, source, w = rec["text"], "jd-cache (%s)" % rec.get("source", "?"), []
     warnings += w
     with open(os.path.join(d, "jd.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("%s\n%s\nSource: %s (%s)\n\n%s\n" % (meta.get("title", ""), url, source, day, jd))

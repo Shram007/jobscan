@@ -60,7 +60,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for module responsibilities, in
 
 ## Testing
 
-- 883 self-test checks across 32 modules (`python jobscan/selftests.py`)
+- 885 self-test checks across 32 modules (`python jobscan/selftests.py`)
 - 216 pytest tests including randomized invariant tests (`python -m pytest -q`)
 - Golden filter baseline (`python jobscan/golden/verify.py`)
 - CI runs lint, self-tests, pytest and the golden check on Linux and Windows (`.github/workflows/ci.yml`)
