@@ -1,0 +1,5 @@
+
+## 2026-10-08 daily scan — human-review item
+
+- **location_reject gap (not auto-fixed, code change, out of scope for self_improve):** a discovery-verification candidate (Ashby `g2i`, job "Software Engineer" / Elixir dev for client Denim, url .../g2i/d9a764c2-...) had `location: "LATAM"` with text explicitly "Based in Latin America ... full-time contract lasting at least six months" — no US option at all — yet `location_reject()` returned `None` (kept). "LATAM" isn't in the NON_US_MARKERS/NON_US_WORD tables in `filters_location.py`, so it fell through as ambiguous-keep. Manually excluded from today's push. Recommend adding "latam" / "latin america" (as a bare region with no US alternative) to the non-US marker list, with a selftest case, next time `filters.py` is edited by a human.
+- Step 6 discovery this run confirmed and promoted 3 new boards: ashby:g2i, ashby:Cohere, lever:waabi (each had >=1 posting pass the full unchanged screen in the wide 2026-06-01+ verification window). Only g2i yielded a job inside today's 24h window, and that one was the LATAM false-keep above, so net real adds from discovery today: 0.

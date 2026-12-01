@@ -1,0 +1,22 @@
+{
+  "_comment": "Local-model screening layer. mode=off is a full passthrough: filters.py behaviour is unchanged and no model is called. Move to shadow for a few scans, read llm-shadow.jsonl and eval/disagreements.json, and only then turn on an assist action.",
+  "mode": "off",
+  "model": "qwen3-coder",
+  "host": "http://127.0.0.1:11434",
+  "timeout_seconds": 90,
+  "num_ctx": 8192,
+  "max_text_chars": 6000,
+  "tasks": {
+    "title_class": true,
+    "yoe_extract": true,
+    "degree_req": true,
+    "sponsorship": true,
+    "jd_digest": false
+  },
+  "assist_actions": {
+    "reject_on_yoe": false,
+    "reject_on_degree": false
+  },
+  "shadow_log": "llm-shadow.jsonl",
+  "action_log": "llm-actions.jsonl"
+}

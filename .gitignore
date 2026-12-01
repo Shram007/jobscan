@@ -1,0 +1,24 @@
+# personal data (copy the *.example.json files to use)
+profile.json
+referrals.json
+.sync-token
+applications.db
+applications.db-*
+dashboard-state.json
+not-a-fit.json.bak
+packs/
+digest/
+tailored/*
+!tailored/.gitkeep
+
+# regenerable
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.jsonl
+*.bak
+*.egg-info/
+build/
+dist/
+node_modules/

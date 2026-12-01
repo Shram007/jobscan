@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "protected_invariants": [
+    "dedup_seen_append_only",
+    "greenhouse_first_published",
+    "lever_pagination",
+    "mandatory_push",
+    "ncg_gate",
+    "seniority_direction",
+    "work_auth_reject"
+  ],
+  "policy": {
+    "stale_days_threshold": 60,
+    "stale_runs_to_park": 3,
+    "fetch_failures_to_twopass": 2,
+    "sr_fetch_failures_to_twopass": 1,
+    "fetch_failures_to_park": 3,
+    "auto_tuning": "strict-only"
+  },
+  "tunables": {
+    "afterDate_lookback_hours": 48,
+    "dup_cap": null,
+    "discovery_queries": [
+      "site:jobs.ashbyhq.com AI engineer OR LLM engineer remote",
+      "site:job-boards.greenhouse.io backend engineer OR full-stack engineer new grad",
+      "site:jobs.lever.co founding engineer OR platform engineer remote United States",
+      "site:workatastartup.com founding full-stack engineer OR AI engineer remote",
+      "site:boards.greenhouse.io solutions engineer OR forward deployed engineer",
+      "site:jobs.ashbyhq.com full-stack engineer OR backend engineer New York",
+      "site:jobs.lever.co AI engineer OR ML engineer San Francisco",
+      "site:job-boards.greenhouse.io new grad software engineer remote",
+      "Software Engineer -Senior -Lead -Staff -Principal site:job-boards.greenhouse.io",
+      "Software Engineer -Senior -Lead -Staff -Principal site:jobs.ashbyhq.com",
+      "Software Engineer -Senior -Lead -Staff -Principal site:jobs.lever.co",
+      "Full Stack Engineer -Senior -Staff new grad site:job-boards.greenhouse.io",
+      "Backend Engineer OR AI Engineer -Senior -Staff site:jobs.ashbyhq.com",
+      "New Grad Software Engineer 2025 OR 2026 site:job-boards.greenhouse.io"
+    ],
+    "selftest_expected": {
+      "filters": 133,
+      "parse_board": 51,
+      "push": 35,
+      "build_dashboard": 10,
+      "sr_twopass": 13,
+      "gh_twopass": 7,
+      "self_improve": 27,
+      "discover_boards": 23,
+      "migrate_state": 12,
+      "serve": 71,
+      "applications": 34,
+      "store": 34,
+      "apply_queue": 59,
+      "apply_pack": 32,
+      "digest": 19,
+      "removals": 16,
+      "candidate": 11,
+      "fit": 33,
+      "sponsors": 30,
+      "close_stale": 6,
+      "board_probe": 14,
+      "jobactions": 16,
+      "sync": 8,
+      "tailor": 47,
+      "tailor_inbox": 13,
+      "jobs": 17,
+      "tui": 40,
+      "inbox": 35,
+      "intuit_twopass": 15,
+      "resume_match": 26,
+      "score_matches": 10
+    }
+  },
+  "referral_companies": [
+    "ExampleCorp",
+    "Sample Inc",
+    "Demo Labs",
+    "Meta"
+  ],
+  "excluded_companies": [],
+  "extra_denylist_companies": [],
+  "boards": {
+    "greenhouse": [
+      {
+        "slug": "arizeai",
+        "name": "Arize AI",
+        "status": "active",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-11-10",
+        "notes": ""
+      },
+      {
+        "slug": "gleanwork",
+        "name": "Glean",
+        "status": "active",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-11-25",
+        "notes": ""
+      },
+      {
+        "slug": "hightouch",
+        "name": "Hightouch",
+        "status": "parked",
+        "fetch_mode": "twopass",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 3,
+        "last_newest_posting": null,
+        "notes": "auto: parked after 3 consecutive fetch failures"
+      }
+    ],
+    "ashby": [
+      {
+        "slug": "eloquentai",
+        "name": "Eloquent AI",
+        "status": "parked",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 3,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-02-19",
+        "notes": "auto: parked, newest posting 2026-02-19 (181d) stale for 3 runs"
+      },
+      {
+        "slug": "Distyl",
+        "name": "Distyl",
+        "status": "active",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-10-30",
+        "notes": ""
+      },
+      {
+        "slug": "hebbia-ai",
+        "name": "Hebbia",
+        "status": "active",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-11-02",
+        "notes": ""
+      }
+    ],
+    "lever": [
+      {
+        "slug": "AIFund",
+        "name": "AI Fund",
+        "status": "active",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-10-26",
+        "notes": ""
+      },
+      {
+        "slug": "jobgether",
+        "name": "Jobgether",
+        "status": "parked",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-08-20",
+        "notes": "REMOVED 2026-08-20 by user: third-party aggregator, masks real employer, unclear where applications route. Never fetch."
+      },
+      {
+        "slug": "zoox",
+        "name": "Zoox",
+        "status": "active",
+        "fetch_mode": "content",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 0,
+        "last_newest_posting": "2026-11-25",
+        "notes": ""
+      }
+    ],
+    "smartrecruiters": [
+      {
+        "slug": "Sandisk",
+        "name": "SanDisk",
+        "status": "parked",
+        "fetch_mode": "twopass",
+        "consecutive_stale_runs": 0,
+        "consecutive_fetch_failures": 4,
+        "last_newest_posting": null,
+        "notes": "auto: parked after 3 consecutive fetch failures"
+      }
+    ],
+    "amazon": {
+      "queries": [
+        "software engineer",
+        "machine learning engineer"
+      ],
+      "status": "active",
+      "consecutive_fetch_failures": 0,
+      "notes": ""
+    },
+    "intuit": {
+      "queries": [
+        "software engineer",
+        "machine learning engineer",
+        "AI engineer"
+      ],
+      "status": "active",
+      "consecutive_fetch_failures": 0,
+      "notes": "jobs.intuit.com TalentBrew, fetched by jobscan/intuit_twopass.py (2026-10-17). Referral company."
+    }
+  }
+}

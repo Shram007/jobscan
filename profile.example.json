@@ -1,0 +1,40 @@
+{
+  "name": "Your Name",
+  "email": "you@example.com",
+  "phone": "+1 555 000 0000",
+  "location": "City, ST",
+  "timezone": "",
+  "links": {
+    "github": "https://github.com/your-handle",
+    "linkedin": "https://linkedin.com/in/your-handle",
+    "portfolio": ""
+  },
+  "education": [
+    {
+      "school": "Your University",
+      "degree": "BS, Computer Science",
+      "gpa": "",
+      "graduated": "2026-05"
+    }
+  ],
+  "work_authorization": {
+    "requires_sponsorship": false,
+    "detail": ""
+  },
+  "excluded_companies": [],
+  "resumes": {
+    "startup": "profile/resume_startup.pdf",
+    "bigtech": "profile/resume_bigtech.pdf"
+  },
+  "answers": {
+    "earliest_start_date": "",
+    "salary_expectation": "",
+    "willing_to_relocate": "",
+    "how_did_you_hear": "",
+    "notice_period": ""
+  },
+  "outreach_email": "you@example.com",
+  "headline": "New Grad SWE",
+  "summary": "entry-level full-stack software engineer; core stack Python, TypeScript, React, PostgreSQL",
+  "facts_file": "profile/facts.md"
+}

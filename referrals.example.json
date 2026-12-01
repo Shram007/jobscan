@@ -1,0 +1,14 @@
+{
+  "ExampleCorp": {
+    "referrer": "Alex Example",
+    "email": "alex@example.com"
+  },
+  "Sample Inc": {
+    "referrer": "Sam Sample",
+    "messageDraft": true
+  },
+  "Demo Labs": {
+    "referrer": null,
+    "messageDraft": true
+  }
+}

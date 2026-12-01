@@ -1,0 +1,57 @@
+{
+  "max_age_days": 45,
+  "min_score": 75,
+  "include_estimates": false,
+  "per_company_cap": 1,
+  "weights": {
+    "match": {
+      "strong": 30,
+      "good": 18,
+      "partial": 8
+    },
+    "freshness_max": 25,
+    "ease_max": 15,
+    "resume_ready": 12,
+    "referral": 8,
+    "title_boost_each": 3,
+    "title_boost_max": 12,
+    "fit_max": 30,
+    "fit_unknown": 0.4,
+    "sponsor": {"strong": 15, "some": 10, "few": 5, "none": -10}
+  },
+  "sponsor_tiers": {"strong": 50, "some": 5, "few": 1},
+  "minutes_to_ask_referral": 3,
+  "title_boost_keywords": [
+    "founding",
+    "forward deployed",
+    "applied ai",
+    "ai engineer",
+    "full stack",
+    "full-stack",
+    "new grad",
+    "entry level",
+    "entry-level",
+    "platform",
+    "product engineer",
+    "software engineer i"
+  ],
+  "minutes_by_ats": {
+    "ashby": 5,
+    "lever": 5,
+    "greenhouse": 5,
+    "workatastartup": 12,
+    "workable": 12,
+    "smartrecruiters": 12,
+    "icims": 12,
+    "workday": 12,
+    "other": 12
+  },
+  "minutes_to_tailor": 15,
+  "tailor": {
+    "model": "sonnet",
+    "daily_cap": 25,
+    "budget_usd": 70,
+    "est_cost_usd": 2.0,
+    "stale_hours": 3
+  }
+}

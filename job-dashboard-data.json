@@ -1,0 +1,450 @@
+[
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Acme Robotics",
+    "location": "Remote (US)",
+    "url": "https://jobs.ashbyhq.com/acmerobotics/6513270e-269e-0d37-f2a7-4de452e6b438",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-11-28",
+    "status": "applied"
+  },
+  {
+    "title": "Platform Engineer",
+    "company": "Northwind AI",
+    "location": "Austin, TX",
+    "url": "https://jobs.ashbyhq.com/northwindai/36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+    "match": "🔥 Strong",
+    "source": "Ashby",
+    "postedDate": "2026-11-26",
+    "status": "applied"
+  },
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Globex Cloud",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/globexcloud/jobs/4867017",
+    "match": "✅ Good",
+    "source": "Greenhouse API",
+    "postedDate": "2026-10-26"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Initech Labs",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.lever.co/initechlabs/93bd04cf-0fd6-30f1-f29d-0da9953f48f1",
+    "match": "🔥 Strong",
+    "source": "Lever",
+    "postedDate": "2026-11-06"
+  },
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Umbrella Data",
+    "location": "New York, NY",
+    "url": "https://job-boards.greenhouse.io/umbrelladata/jobs/4151262",
+    "match": "✅ Good",
+    "source": "Greenhouse API",
+    "postedDate": "2026-10-28"
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "Hooli Systems",
+    "location": "New York, NY",
+    "url": "https://hoolisystems.wd5.myworkdayjobs.com/en-US/careers/job/94e3bf91",
+    "match": "🔥 Strong",
+    "source": "Exa",
+    "postedDate": "2026-10-22"
+  },
+  {
+    "title": "Forward Deployed Engineer",
+    "company": "ExampleCorp",
+    "location": "Austin, TX",
+    "url": "https://careers.examplecorp.example.com/jobs/0f4205b4",
+    "match": "🟡 Partial",
+    "source": "Exa",
+    "postedDate": "2026-11-18",
+    "referral": true
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "Sample Inc",
+    "location": "San Francisco, CA",
+    "url": "https://careers.sampleinc.example.com/jobs/7403e430",
+    "match": "✅ Good",
+    "source": "Exa",
+    "postedDate": "2026-11-12",
+    "referral": true
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "Demo Labs",
+    "location": "Austin, TX",
+    "url": "https://jobs.lever.co/demolabs/4cdd2055-930d-6eaf-14f4-733f3e7d1bfb",
+    "match": "🔥 Strong",
+    "source": "Lever",
+    "postedDate": "2026-10-31",
+    "referral": true
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "Stark Analytics",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/starkanalytics/830e07bc-1e39-8f10-12bd-4acefaecbd38",
+    "match": "🟡 Partial",
+    "source": "Ashby",
+    "postedDate": "2026-11-21"
+  },
+  {
+    "title": "Software Engineer I",
+    "company": "Acme Robotics",
+    "location": "New York, NY",
+    "url": "https://jobs.ashbyhq.com/acmerobotics/ab1031d0-f646-e1f4-0a09-7c976bf46c69",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-10-27"
+  },
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Northwind AI",
+    "location": "Remote (US)",
+    "url": "https://jobs.ashbyhq.com/northwindai/9474031b-7f26-144b-9828-9fcd59a54a7b",
+    "match": "🟡 Partial",
+    "source": "Ashby",
+    "postedDate": "2026-11-02"
+  },
+  {
+    "title": "Software Engineer I",
+    "company": "Globex Cloud",
+    "location": "Austin, TX",
+    "url": "https://job-boards.greenhouse.io/globexcloud/jobs/4063616",
+    "match": "🔥 Strong",
+    "source": "Greenhouse API",
+    "postedDate": "2026-11-12"
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "Initech Labs",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.lever.co/initechlabs/58d5563d-ab2c-d31e-e315-128862c33a4f",
+    "match": "✅ Good",
+    "source": "Lever",
+    "postedDate": "2026-11-02"
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "Umbrella Data",
+    "location": "Austin, TX",
+    "url": "https://job-boards.greenhouse.io/umbrelladata/jobs/4301394",
+    "match": "✅ Good",
+    "source": "Greenhouse API",
+    "postedDate": "2026-11-23"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Hooli Systems",
+    "location": "New York, NY",
+    "url": "https://hoolisystems.wd5.myworkdayjobs.com/en-US/careers/job/2a96fb1a",
+    "match": "🟡 Partial",
+    "source": "Exa",
+    "postedDate": "2026-11-06"
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "ExampleCorp",
+    "location": "Austin, TX",
+    "url": "https://careers.examplecorp.example.com/jobs/8cdb305f",
+    "match": "🟡 Partial",
+    "source": "Exa",
+    "postedDate": "2026-11-05",
+    "referral": true
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Sample Inc",
+    "location": "Austin, TX",
+    "url": "https://careers.sampleinc.example.com/jobs/26bb7dbd",
+    "match": "🟡 Partial",
+    "source": "Exa",
+    "postedDate": "2026-11-17",
+    "referral": true
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Demo Labs",
+    "location": "New York, NY",
+    "url": "https://jobs.lever.co/demolabs/010c4759-482c-9cbc-4343-5cc52eae05cf",
+    "match": "✅ Good",
+    "source": "Lever",
+    "postedDate": "2026-11-05",
+    "referral": true
+  },
+  {
+    "title": "Software Engineer I",
+    "company": "Stark Analytics",
+    "location": "Remote (US)",
+    "url": "https://jobs.ashbyhq.com/starkanalytics/b0c4312d-2020-3626-f3fe-39c0519088f5",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-10-30"
+  },
+  {
+    "title": "Platform Engineer",
+    "company": "Acme Robotics",
+    "location": "Austin, TX",
+    "url": "https://jobs.ashbyhq.com/acmerobotics/dfe01893-f3ae-d0b6-c7ac-1491def88334",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-10-27"
+  },
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Northwind AI",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/northwindai/66836886-a260-cd0b-7b45-145c1a81682c",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-11-19"
+  },
+  {
+    "title": "Software Engineer I",
+    "company": "Globex Cloud",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/globexcloud/jobs/4107352",
+    "match": "✅ Good",
+    "source": "Greenhouse API",
+    "postedDate": "2026-12-01"
+  },
+  {
+    "title": "Software Engineer I",
+    "company": "Initech Labs",
+    "location": "Austin, TX",
+    "url": "https://jobs.lever.co/initechlabs/068739fa-9d1d-e2a0-5d15-8a2ff2ee4e45",
+    "match": "🔥 Strong",
+    "source": "Lever",
+    "postedDate": "2026-11-18"
+  },
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Umbrella Data",
+    "location": "Remote (US)",
+    "url": "https://job-boards.greenhouse.io/umbrelladata/jobs/4381853",
+    "match": "🟡 Partial",
+    "source": "Greenhouse API",
+    "postedDate": "2026-11-01"
+  },
+  {
+    "title": "Software Engineer, New Grad",
+    "company": "Hooli Systems",
+    "location": "San Francisco, CA",
+    "url": "https://hoolisystems.wd5.myworkdayjobs.com/en-US/careers/job/7afb2c68",
+    "match": "🔥 Strong",
+    "source": "Exa",
+    "postedDate": "2026-11-12"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "ExampleCorp",
+    "location": "Remote (US)",
+    "url": "https://careers.examplecorp.example.com/jobs/7a86f7a2",
+    "match": "🔥 Strong",
+    "source": "Exa",
+    "postedDate": "2026-11-21",
+    "referral": true
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Sample Inc",
+    "location": "New York, NY",
+    "url": "https://careers.sampleinc.example.com/jobs/2587be6b",
+    "match": "🟡 Partial",
+    "source": "Exa",
+    "postedDate": "2026-10-28",
+    "referral": true
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "Demo Labs",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.lever.co/demolabs/d86f40f6-b239-f3c7-174c-77a2dd02de92",
+    "match": "✅ Good",
+    "source": "Lever",
+    "postedDate": "2026-10-29",
+    "referral": true
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "Stark Analytics",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/starkanalytics/c7702420-8aa4-248c-8857-f9a43908f227",
+    "match": "🟡 Partial",
+    "source": "Ashby",
+    "postedDate": "2026-11-10"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Acme Robotics",
+    "location": "Austin, TX",
+    "url": "https://jobs.ashbyhq.com/acmerobotics/cda6c6fd-bd68-5167-6693-4036d17e4497",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-11-19"
+  },
+  {
+    "title": "Full Stack Engineer",
+    "company": "Northwind AI",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/northwindai/ca44eb86-0726-e25c-fd56-a926076b3e36",
+    "match": "✅ Good",
+    "source": "Ashby",
+    "postedDate": "2026-11-01"
+  },
+  {
+    "title": "Backend Engineer",
+    "company": "Globex Cloud",
+    "location": "Remote (US)",
+    "url": "https://job-boards.greenhouse.io/globexcloud/jobs/4982537",
+    "match": "🔥 Strong",
+    "source": "Greenhouse API",
+    "postedDate": "2026-11-09"
+  },
+  {
+    "title": "Software Engineer I",
+    "company": "Initech Labs",
+    "location": "Remote (US)",
+    "url": "https://jobs.lever.co/initechlabs/5675f6ad-325b-55dd-7857-29763a12917c",
+    "match": "✅ Good",
+    "source": "Lever",
+    "postedDate": "2026-11-01"
+  },
+  {
+    "title": "Platform Engineer",
+    "company": "Umbrella Data",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/umbrelladata/jobs/4088896",
+    "match": "✅ Good",
+    "source": "Greenhouse API",
+    "postedDate": "2026-11-24"
+  },
+  {
+    "title": "Platform Engineer",
+    "company": "Hooli Systems",
+    "location": "Austin, TX",
+    "url": "https://hoolisystems.wd5.myworkdayjobs.com/en-US/careers/job/a2c68e45",
+    "match": "✅ Good",
+    "source": "Exa",
+    "postedDate": "2026-11-26"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "ExampleCorp",
+    "location": "San Francisco, CA",
+    "url": "https://careers.examplecorp.example.com/jobs/28aaca51",
+    "match": "✅ Good",
+    "source": "Exa",
+    "postedDate": "2026-11-23",
+    "referral": true
+  },
+  {
+    "title": "Forward Deployed Engineer",
+    "company": "Sample Inc",
+    "location": "New York, NY",
+    "url": "https://careers.sampleinc.example.com/jobs/256badf9",
+    "match": "🔥 Strong",
+    "source": "Exa",
+    "postedDate": "2026-10-24",
+    "referral": true
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Demo Labs",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.lever.co/demolabs/03a56cc1-057a-40b2-2188-287e8c5c715f",
+    "match": "✅ Good",
+    "source": "Lever",
+    "postedDate": "2026-11-25",
+    "referral": true
+  },
+  {
+    "title": "Full Stack Engineer",
+    "company": "Stark Analytics",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/starkanalytics/dfb85c0d-d37e-e915-31de-c4f4df2a8b79",
+    "match": "🔥 Strong",
+    "source": "Ashby",
+    "postedDate": "2026-11-30"
+  },
+  {
+    "title": "Platform Engineer",
+    "company": "Acme Robotics",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/acmerobotics/53740902-9620-bf0d-c380-84a03d93fd4c",
+    "match": "🔥 Strong",
+    "source": "Ashby",
+    "postedDate": "2026-10-28"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Northwind AI",
+    "location": "Austin, TX",
+    "url": "https://jobs.ashbyhq.com/northwindai/754a09cd-e5cf-edfa-5a91-96f0bd6b881a",
+    "match": "🟡 Partial",
+    "source": "Ashby",
+    "postedDate": "2026-10-25"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Globex Cloud",
+    "location": "Remote (US)",
+    "url": "https://job-boards.greenhouse.io/globexcloud/jobs/4159211",
+    "match": "🟡 Partial",
+    "source": "Greenhouse API",
+    "postedDate": "2026-10-29"
+  },
+  {
+    "title": "Founding Engineer",
+    "company": "Initech Labs",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.lever.co/initechlabs/0101b811-9bca-3cb7-2ee0-289dc6c91b92",
+    "match": "✅ Good",
+    "source": "Lever",
+    "postedDate": "2026-11-22"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Umbrella Data",
+    "location": "Austin, TX",
+    "url": "https://job-boards.greenhouse.io/umbrelladata/jobs/4341817",
+    "match": "🟡 Partial",
+    "source": "Greenhouse API",
+    "postedDate": "2026-10-29"
+  },
+  {
+    "title": "Full Stack Engineer",
+    "company": "Hooli Systems",
+    "location": "Remote (US)",
+    "url": "https://hoolisystems.wd5.myworkdayjobs.com/en-US/careers/job/0e8bec94",
+    "match": "🟡 Partial",
+    "source": "Exa",
+    "postedDate": "2026-11-19"
+  },
+  {
+    "title": "Forward Deployed Engineer",
+    "company": "ExampleCorp",
+    "location": "New York, NY",
+    "url": "https://careers.examplecorp.example.com/jobs/072235c2",
+    "match": "✅ Good",
+    "source": "Exa",
+    "postedDate": "2026-11-27",
+    "referral": true
+  },
+  {
+    "title": "Forward Deployed Engineer",
+    "company": "Sample Inc",
+    "location": "Austin, TX",
+    "url": "https://careers.sampleinc.example.com/jobs/330c16a3",
+    "match": "✅ Good",
+    "source": "Exa",
+    "postedDate": "2026-11-14",
+    "referral": true
+  }
+]

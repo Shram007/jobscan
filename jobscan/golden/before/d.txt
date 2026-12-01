@@ -1,0 +1,112 @@
+SCANNED 1556 | KEPT 56 | REJECTED 1494 | dup-capped 6
+
+KEPT:
+Solutions Architect - MFG | databricks | Remote - Texas | https://databricks.com/company/careers/open-positions/job?gh_jid=8434341002 | 2026-02-24
+Solutions Architect - Strategic AI Natives | databricks | Remote - California; Remote - Colorado; Remote - Oregon; Remote - Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002 | 2026-05-11
+AI Engineer - FDE (Forward Deployed Engineer) | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002 | 2026-05-13
+Delivery Solutions Architect - High-Tech & Manufacturing | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8549046002 | 2026-05-15
+Delivery Solutions Architect - Digital Native Business | databricks | Remote - California; Remote - Oregon; Remote - Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8548986002 | 2026-05-18
+Delivery Solutions Architect - Communications, Media, Entertainment & Games | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8598012002 | 2026-06-18
+Solutions Architect - Financial Services (Asset and Wealth Management) | databricks | Central - United States; Chicago, Illinois; Massachusetts; New York; North Carolina; Northeast - United States; Washington, D.C. | https://databricks.com/company/careers/open-positions/job?gh_jid=8605158002 | 2026-06-24
+Field Application Engineer (New College Grad, Summer 2026 Start) | SanDisk | Milpitas, CA, United States | https://jobs.smartrecruiters.com/SanDisk/744000136097669 | 2026-07-06  [REFERRAL]  [degree requirement unverified; NCG role is not core software engineering]
+Solutions Architect - Strat Media  | databricks | Remote - California; San Francisco, California; West Coast - United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8629113002 | 2026-07-13
+Delivery Solutions Architect - Startups & Emerging Enterprise | databricks | Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - New York; Remote - Oregon; Remote - Texas; Remote - Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002 | 2026-07-15
+Solutions Architect - Agencies  | databricks | New York City, New York; Northeast - United States; Remote - New York | https://databricks.com/company/careers/open-positions/job?gh_jid=8625636002 | 2026-07-16
+Solutions Architect | databricks | San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8661245002 | 2026-08-10
+AI Engineer — GTM Analytics | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8638847002 | 2026-07-30
+Solutions Architect - AI Natives Business, Strategic | databricks | Remote - California; Remote - Colorado; Remote - Oregon; Remote - Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8563181002 | 2026-08-03
+Solutions Architect - Digital Native Business, Named Accounts | databricks | Nevada; Remote - California; Remote - Colorado; Remote - Oregon; Remote - Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8569640002 | 2026-08-03
+Solutions Architect - Real Money Gaming | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8625638002 | 2026-08-05
+Delivery Solutions Architect - Oil & Gas | databricks | Remote - Texas | https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002 | 2026-08-06
+Delivery Solutions Architect - Healthcare & Life Sciences | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8597642002 | 2026-08-10
+Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services) | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002 | 2026-08-10
+Specialist Solutions Architect - Data Engineering & Warehousing (Digital Native Business) | databricks | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8649971002 | 2026-08-12
+Compute Platform System Safety Engineer |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/7ca52fd4-a683-4ba9-a635-5155f90be4f7 | 2026-01-02
+Platform Engineer |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/adb74515-a246-41b8-aba5-46d8a0e213a1 | 2026-01-15
+Software Development Engineer in Test, Platform Safety Assurance |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/8914da26-af12-40ce-8819-bfc9fbf98cf2 | 2026-02-19
+Systems PhD - Software Engineer  | databricks | Bellevue, Washington; Seattle, Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002 | 2026-03-26
+Delivery Solutions Architect - Financial Services | databricks | Georgia; Illinois; Massachusetts; New York; North Carolina; Washington, D.C. | https://databricks.com/company/careers/open-positions/job?gh_jid=8442976002 | 2026-04-10
+Software Engineer - C++  GPU Performance |  | Foster City, CA / Foster City, CA / Boston, MA / San Diego, CA / Seattle, WA | https://jobs.lever.co/zoox/51630efc-50f6-461c-8d56-ebed59a5d0d6 | 2026-04-16
+Sensor Software Engineer - Core Sensors |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/9abd3543-0d46-4fd8-882c-2fe93d75a51b | 2026-04-17
+Software Engineer - Back End |  | San Francisco / New York | https://jobs.ashbyhq.com/Distyl/a906a364-236d-4c41-a844-dced0c394936 | 2026-04-29
+Solutions Architect - Financial Services (Professional Services)  | databricks | Illinois; Massachusetts; New Jersey; New York; Washington, D.C. | https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002 | 2026-05-07
+Software Engineer, Android |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/d48270e1-81e0-4f04-ab9e-d1fc25313f76 | 2026-05-08
+Software Engineer - Driving Behavior |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/71a2b465-11fb-49fa-b5f8-29757bc6bba6 | 2026-05-12
+Software Engineer - Ride and Fleet Services |  | San Diego, CA / San Diego, CA / Seattle, WA / Foster City, CA | https://jobs.lever.co/zoox/2783987b-5ab8-4447-a9e4-77745439e7ba | 2026-05-12
+Software Engineer, ML Performance Optimization |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/bc11276c-8db7-426e-9d00-d41c2097723a | 2026-05-28
+Software Engineer, Operational Tools |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/c8ca7105-5044-49ee-88d3-cf6b7145a2ec | 2026-05-29
+Embedded Software Engineer |  | San Diego, CA / San Diego, CA | https://jobs.lever.co/zoox/0dd5de4b-4e98-4808-85fd-e739e7fc5bba | 2026-06-10
+Software Engineer - Mapping Data Software |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/8102c816-7ce1-49c8-8093-f46c8074652c | 2026-06-18
+Software Engineer, Web Products | databricks | Mountain View, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8635225002 | 2026-07-15
+Software Engineer - Robot Link Platform |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/44136143-ba13-4839-bdc5-26a7633080a3 | 2026-06-26
+Contract Student Worker – Hardware Software Integration Engineer (Full-Time 40 hrs/wk) |  | Hayward, CA / Hayward, CA | https://jobs.lever.co/zoox/76845566-1870-4836-91ee-ff8e27462f8d | 2026-07-08
+Embedded Software Engineer - Power Systems |  | San Diego, CA / San Diego, CA / Foster City, CA | https://jobs.lever.co/zoox/b1bba11f-2b04-4a4a-8095-752c04182af1 | 2026-07-14
+Machine Learning Automation Engineer |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/b5f6f5f4-1a0a-42a2-a72b-f4ed5c3be562 | 2026-07-17
+Software Engineer, ML Platform (ML Training) |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/d4108968-e83d-4d87-a92c-e4cd1823801c | 2026-07-20
+Machine Learning Engineer - ML Agents and Planning |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/d736debf-c361-4a7c-81fd-6c3125ab03c0 | 2026-07-23
+Software Engineer, Fleet Simulation (Core Data Science) |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/18b6dfa0-d581-4d29-ac79-5d6e666aa9c3 | 2026-07-24
+Solutions Architect - Financial Services (Banking and Payments)  | databricks | Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Portland, Oregon; San Francisco, California; Seattle, Washington | https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002 | 2026-07-27
+Machine Learning Engineer, OIS-Core Engine | Amazon | US, TX, Austin | https://www.amazon.jobs/en/jobs/10485323/machine-learning-engineer-ois-core-engine | 2026-07-27  [REFERRAL]
+Software Development Engineer, IAM | Amazon | US, WA, Seattle | https://www.amazon.jobs/en/jobs/10485640/software-development-engineer-iam | 2026-07-28  [REFERRAL]
+Solutions Architect - Financial Services | databricks | Georgia; Illinois; Massachusetts; New York; Washington, D.C. | https://databricks.com/company/careers/open-positions/job?gh_jid=8604468002 | 2026-07-29
+Embedded Software Engineer - MCU Platforms |  | Foster City, CA / Foster City, CA / San Diego, CA / Seattle, WA | https://jobs.lever.co/zoox/4c16c18c-18c0-433c-bc21-8bd72824a1d9 | 2026-08-04
+Software Systems Engineer - Security |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/896f37b9-80b7-4077-a937-e499151ce5f2 | 2026-08-05
+Software Development Engineer, Prime Video Sports News and Linear | Amazon | US, TX, Austin | https://www.amazon.jobs/en/jobs/10494557/software-development-engineer-prime-video-sports-news-and-linear | 2026-08-06  [REFERRAL]
+Embedded Software Engineer - Battery Management Systems |  | San Diego, CA / San Diego, CA / Foster City, CA | https://jobs.lever.co/zoox/082ed20c-b8e1-4b1c-9c22-4738ad94055d | 2026-08-06
+Embedded Software Engineer - Body Systems |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/46c23963-2be1-4037-8f1a-ce87bdccde6d | 2026-08-06
+Contract Student Worker - Machine Learning Engineer - Data Mining & VLM (Full-time) |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/7206fd97-14e4-43a0-b903-ba65dfeee53e | 2026-08-07
+Software Engineer - C++ Core Data |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/c2abc555-0105-4eda-b9c9-5c9ee28703e7 | 2026-08-25
+Software Engineer, Wireless Technologies |  | Foster City, CA / Foster City, CA | https://jobs.lever.co/zoox/7522162e-a518-444e-8fe7-49b8b45bbdd3 | 2026-08-26
+
+REJECT COUNTS BY STAGE:
+  excluded   417
+  dedup      0
+  work-auth  36
+  title      962
+  ncg-gate   0
+  location   54
+  date       22
+  seniority  3
+
+WORK-AUTH REJECTS (audit):
+  Core Account Executive - Public Sector @ databricks -- program marker in title: public sector
+  Delivery Solutions Architect - Public Sector @ databricks -- program marker in title: public sector
+  Director, Enterprise Sales, Public Sector @ databricks -- program marker in title: public sector
+  Enterprise Account Executive - Public Sector @ databricks -- program marker in title: public sector
+  Enterprise Account Executive - Public Sector @ databricks -- program marker in title: public sector
+  Enterprise Core Account Executive, Public Sector @ databricks -- program marker in title: public sector
+  Field CTO - Public Sector @ databricks -- program marker in title: public sector
+  Forward Deployed Engineer (FDE) - Public Sector @ databricks -- program marker in title: public sector
+  Head of AI Forward Deployed Engineering (FDE), Public Sector @ databricks -- program marker in title: public sector
+  Manager, Forward Deployed Engineering - Public Sector @ databricks -- program marker in title: public sector
+  Named Core Account Executive (Public Sector) @ databricks -- program marker in title: public sector
+  Solutions Architect - Public Sector  @ databricks -- program marker in title: public sector
+  Solutions Architect - Public Sector  @ databricks -- program marker in title: public sector
+  Solutions Architect - Public Sector (SLED) @ databricks -- program marker in title: public sector
+  Sr. AI Engineer - FDE (Forward Deployed Engineer) - U.S. Federal Sector @ databricks -- keyword in title: federal sector
+  Sr. Field Technical Program Manager, Forward Deployed Engineering - Public Sector @ databricks -- program marker in title: public sector
+  Sr. Forward Deployed Engineer (FDE) - Public Sector @ databricks -- program marker in title: public sector
+  Sr. Forward Deployed Engineer (FDE) - Public Sector  @ databricks -- program marker in title: public sector
+  Sr. Manager, Field Engineering - Public Sector (Intel, Navy, Air Force) @ databricks -- program marker in title: public sector
+  Sr Production Engineer- Public Sector @ databricks -- program marker in title: public sector
+  Sr Software Engineer -Public Sector @ databricks -- program marker in title: public sector
+  Sr. Solutions Architect (Pre-sales) – Public Sector @ databricks -- program marker in title: public sector
+  Sr. Solutions Architect - Public Sector (Defense Industrial Base) @ databricks -- program marker in title: defense
+  Sr. Solutions Architect - Public Sector (SLED) @ databricks -- program marker in title: public sector
+  Sr. Solutions Architect - Public Sector (SLED)  @ databricks -- program marker in title: public sector
+  Sr. Solutions Engineer - Public Sector (Defense Industrial Base) @ databricks -- program marker in title: defense
+  Sr. Solutions Engineer - Public Sector (DoW - 4th Estate) @ databricks -- program marker in title: public sector
+  Sr Staff Production Engineer- Public Sector @ databricks -- program marker in title: public sector
+  Staff Production Engineer- Public Sector @ databricks -- program marker in title: public sector
+  Staff Software Engineer- Public Sector @ databricks -- program marker in title: public sector
+  Staff Technical Program Manager - Cleared/Security  @ databricks -- keyword in title: cleared
+  Strategic  Account Executive, Public Sector @ databricks -- program marker in title: public sector
+  Senior Software Dev Engineer, Amazon Leo @ Amazon -- keyword in text: u.s. citizen
+  Device Software Engineer, Amazon Leo Government @ Amazon -- keyword in text: u.s. citizen
+  Delivery Consultant- AI/ML, Data & Machine Learning (DML) @ Amazon -- keyword in text: us citizen
+  Delivery Consultant- AI/ML, WWPS ProServe Delivery Team @ Amazon -- keyword in text: security clearance
+
+SENIORITY REJECTS (audit):
+  AI Engineer @  -- seniority: 5 YOE stated (max 3)
+  AI Engineer, Evaluation @  -- seniority: 5 YOE stated (max 3)
+  Applied AI Researcher, Multi-Agent Systems @  -- seniority: 5 YOE stated (max 3)

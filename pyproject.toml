@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobscan"
+version = "0.2.0"
+description = "Job-search pipeline: ATS scanning, deterministic filters, ranked apply queue, apply packs, and a local dashboard. Standard library only (plus tzdata on Windows, for zoneinfo)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["tzdata; sys_platform == 'win32'"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+tui = ["textual>=1.0"]
+
+[project.scripts]
+jobscan-serve = "serve:main"
+jobscan-filter = "filters:main"
+jobscan-push = "push:main"
+jobscan-queue = "apply_queue:main"
+jobscan-pack = "apply_pack:main"
+jobscan-digest = "digest:main"
+jobscan-track = "applications:main"
+jobscan-store = "store:main"
+jobscan-check-live = "check_live:main"
+jobscan-selftests = "selftests:main"
+
+[tool.setuptools]
+package-dir = {"" = "jobscan"}
+py-modules = [
+  "applications", "apply_pack", "apply_queue", "build_dashboard", "candidate", "check_live",
+  "digest", "discover_boards", "filters", "filters_auth", "filters_common", "filters_location",
+  "filters_title", "filters_url", "gh_twopass", "llm_client", "llm_eval", "llm_screen",
+  "migrate_state", "parse_board", "push", "selftests", "self_improve", "serve", "sr_twopass", "store",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["jobscan/tests"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+extend-exclude = ["node_modules", "packs", "digest", "resume-tailor"]
+
+[tool.ruff.lint]
+# Real-bug rules only: pyflakes, syntax errors, bugbear. B905 (zip strict) is skipped for style.
+select = ["F", "E9", "B"]
+ignore = ["B905"]
